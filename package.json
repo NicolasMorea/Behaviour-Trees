@@ -1,0 +1,14 @@
+{
+  "name": "com.overthought-games.behaviour-trees",
+  "version": "0.0.0",
+  "displayName": "Behaviour Trees",
+  "description": "Custom Unity Editor tools to create and manage behaviour trees for NPC AI",
+  "unity": "2020.3",
+  "documentationUrl": "https://github.com/NicolasMorea/Behaviour-Trees",
+  "changelogUrl": "https://github.com/NicolasMorea/Behaviour-Trees/releases",
+  "licensesUrl": "https://github.com/NicolasMorea/Behaviour-Trees/blob/master/LICENSE",
+  "author": {
+    "name": "Overthought Games",
+    "url": "https://github.com/NicolasMorea"
+  }
+}
